@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="PaperLingo Privacy Policy — what data leaves your device, which AI providers process it, what stays on your device, and how to delete it." />
+<meta name="theme-color" content="#0a84ff" />
+<title>PaperLingo · Privacy Policy</title>
+<link rel="alternate" hreflang="en" href="./privacy.html" />
+<link rel="alternate" hreflang="zh-Hans" href="./privacy-zh.html" />
+<link rel="canonical" href="./privacy.html" />
+<script>
+  // Auto-redirect Chinese readers to the Simplified Chinese privacy policy.
+  (function () {
+    try {
+      var p = location.pathname;
+      if (p.endsWith('/privacy.html') || p.endsWith('/privacy-zh.html')) {
+        var lang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+        var onZh = p.endsWith('privacy-zh.html');
+        if (!onZh && lang.indexOf('zh') === 0) {
+          location.replace(p.replace('privacy.html', 'privacy-zh.html'));
+        }
+      }
+    } catch (e) {}
+  })();
+</script>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1d1d1f;
+    --muted: #6e6e73;
+    --line: #d2d2d7;
+    --accent: #0a84ff;
+    --accent-bg: #f5f5f7;
+    --code-bg: #f5f5f7;
+    --max: 880px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000;
+      --fg: #f5f5f7;
+      --muted: #a1a1a6;
+      --line: #424245;
+      --accent: #0a84ff;
+      --accent-bg: #1c1c1e;
+      --code-bg: #1c1c1e;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+      "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 56px 24px 96px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 40px; }
+  .brand {
+    font-size: 14px; color: var(--muted);
+    letter-spacing: 0.04em; text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  h1 { font-size: 36px; line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.02em; }
+  h2 { font-size: 22px; margin: 40px 0 10px; letter-spacing: -0.01em; }
+  h3 { font-size: 17px; margin: 22px 0 8px; font-weight: 600; }
+  p { margin: 0 0 12px; }
+  .muted { color: var(--muted); }
+  ul, ol { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  code {
+    background: var(--code-bg); padding: 2px 6px;
+    border-radius: 4px;
+    font-family: "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.92em;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 500; }
+  .yes { color: #1a7f37; font-weight: 600; }
+  .no  { color: #9a3412; font-weight: 600; }
+  .card {
+    background: var(--accent-bg);
+    padding: 18px 22px; border-radius: 12px; margin: 20px 0;
+  }
+  .lang-switch { float: right; font-size: 14px; color: var(--muted); }
+  .lang-switch a { margin-left: 8px; padding: 4px 10px; border-radius: 6px; }
+  .lang-switch a.active { background: var(--accent); color: #fff; }
+  .lang-switch a:hover { text-decoration: none; }
+  .lang-switch a.active:hover { opacity: 0.9; }
+  footer {
+    margin-top: 80px; padding-top: 24px;
+    border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="lang-switch">
+    <a href="./privacy.html" class="active">English</a>
+    <a href="./privacy-zh.html">简体中文</a>
+  </div>
+
+  <header>
+    <div class="brand">PaperLingo · Privacy Policy</div>
+    <h1>Privacy Policy</h1>
+    <p class="muted">Last updated: December 9, 2026</p>
+  </header>
+
+  <p>
+    PaperLingo ("we", "our", "us") respects your privacy. This policy explains what leaves your
+    device when you use PaperLingo (the "App"), what stays on your device, and what we do with it.
+  </p>
+
+  <div class="card">
+    <p style="margin:0"><strong>The short version.</strong> There is no account, no sign-in, no
+    advertising ID, and no analytics or tracking of any kind. Your PDF files are never uploaded and
+    OCR runs entirely on your device. However, the <em>text</em> extracted from a document must be
+    sent to a third-party AI provider to be translated or summarized — that is the core of what the
+    App does. Everything else, including your library, glossaries, notes and reading history, stays
+    on your device.</p>
+  </div>
+
+  <h2>1. Information We Collect</h2>
+
+  <h3>Information you provide</h3>
+  <ul>
+    <li><strong>Document text (required for AI features).</strong> When you translate a document or
+      generate a Quick Read card, term list, page explanation, abstract translation or writing
+      suggestion, the text extracted from that document is transmitted to the AI provider described
+      in Section 4. The App sends this automatically as part of the feature — there is no separate
+      upload step.</li>
+    <li><strong>Page images (one AI feature only).</strong> The "explain this page" feature sends a
+      downscaled image of the page (maximum 1600 px, JPEG quality 0.6) so the AI can describe it.
+      No other feature sends images.</li>
+    <li><strong>Search queries.</strong> When you search for a paper, your search terms are sent to
+      the scholarly metadata services listed in Section 4.</li>
+    <li><strong>Your glossary, notes and reading list.</strong> These are stored only on your device
+      and are not transmitted to us, except that glossary terms you create for a language pair are
+      included in translation requests so they can be applied consistently to your document.</li>
+  </ul>
+
+  <h3>Information collected automatically</h3>
+  <ul>
+    <li><strong>Device identifier.</strong> The App sends a device identifier
+      (<code>identifierForVendor</code>, or a randomly generated identifier stored locally if that is
+      unavailable) with AI requests. This is used for rate limiting and abuse prevention. It is not
+      an advertising identifier and is not shared with third parties for advertising.</li>
+    <li><strong>Subscription status.</strong> Handled entirely by Apple. We receive only anonymous
+      entitlement signals through StoreKit and never see your Apple ID, payment method, or billing
+      details.</li>
+    <li><strong>Local usage counters.</strong> Free-usage counters and credits balance are stored
+      locally on your device (see Section 3). We do not receive them.</li>
+  </ul>
+
+  <h2>2. What We Do Not Collect</h2>
+  <ul>
+    <li><span class="no">No</span> advertising identifier (IDFA), no App Tracking Transparency prompt, and no cross-app tracking.</li>
+    <li><span class="no">No</span> analytics SDK, crash-reporting service, or telemetry service of any kind. PaperLingo contains no third-party analytics or tracking SDK.</li>
+    <li><span class="no">No</span> user account, email address, or sign-in. There is nothing to log in to.</li>
+    <li><span class="no">No</span> iCloud or cloud sync of your library, notes, or glossaries.</li>
+    <li><span class="no">No</span> contact list, location, microphone, health, calendar, or Bluetooth access.</li>
+  </ul>
+
+  <h2>3. Data Stored on Your Device</h2>
+  <p>
+    Most of PaperLingo's data never leaves your device. The App stores the following locally in its
+    app sandbox:
+  </p>
+  <table>
+    <thead><tr><th>What</th><th>Where</th></tr></thead>
+    <tbody>
+      <tr><td>Your library: imported papers, the archived source PDF, extracted text and your translations</td><td>App's Application Support folder</td></tr>
+      <tr><td>Generated outputs (PDF, PowerPoint, Word) and rendered page cache</td><td>App's Documents and Caches folders</td></tr>
+      <tr><td>Quick Read cards, reference lists, paper graphs, reading list, glossary terms</td><td>App's Application Support folder</td></tr>
+      <tr><td>Preferences, credits balance, usage history, free-usage counters</td><td>iOS UserDefaults</td></tr>
+      <tr><td>API keys used for direct AI calls, and the free-trial attempt counter</td><td>iOS Keychain (device-bound, not synced to iCloud Keychain)</td></tr>
+    </tbody>
+  </table>
+  <p>
+    Removing the App from your device deletes the items stored in its Documents and Application
+    Support folders. The free-trial attempt counter and API keys are kept in the Keychain, which
+    survives a reinstall on the same device — this is intentional, so a trial cannot be reset simply
+    by reinstalling.
+  </p>
+  <p>
+    The App provides per-item deletion for individual library entries, cards, references, reading
+    list items and glossary terms. To remove everything at once, delete the App.
+  </p>
+
+  <h2>4. Third-Party Services</h2>
+  <p>
+    PaperLingo uses the following third-party services. When they process your content, they do so
+    under their own privacy policies.
+  </p>
+
+  <h3>AI providers (process document text)</h3>
+  <ul>
+    <li><strong>DeepSeek</strong> (<code>api.deepseek.com</code>) — used for most translation and
+      for the AI reading features.</li>
+    <li><strong>Alibaba Cloud Bailian / Qwen</strong> (<code>dashscope.aliyuncs.com</code>) — used
+      for translation, page explanations and abstract translation. Users whose system language is
+      Simplified Chinese are routed here directly.</li>
+    <li><strong>OpenRouter</strong>, via our own Cloudflare Worker relay — used for translation and
+      for paper search metadata lookups. Requests relayed through our Worker do not carry your
+      content to OpenRouter beyond what the translation itself requires.</li>
+  </ul>
+  <p>
+    <strong>We do not use your content to train models.</strong> The AI providers above process your
+    text solely to return the translation or analysis you asked for. We have no control over, and make
+    no commitment on behalf of, their own model-training practices; their terms govern that.
+  </p>
+
+  <h3>Scholarly metadata services (process search terms)</h3>
+  <ul>
+    <li><strong>OpenAlex</strong> (<code>api.openalex.org</code>) — paper search and metadata.</li>
+    <li><strong>Semantic Scholar</strong> (<code>api.semanticscholar.org</code>) and
+      <strong>Europe PMC</strong> (<code>www.ebi.ac.uk</code>) — lookups for legally available
+      open-access PDFs.</li>
+    <li><strong>arXiv</strong> (<code>arxiv.org</code>) and <strong>doi.org</strong> — downloading
+      papers and resolving DOI links.</li>
+  </ul>
+  <p>
+    Requests to OpenAlex include a contact address in the query string, as that service's
+    documentation asks of API callers.
+  </p>
+
+  <h3>Apple</h3>
+  <p>
+    Purchases, subscriptions and the free-trial entitlement are handled by Apple's StoreKit. PaperLingo
+    does not receive or store your payment details.
+  </p>
+
+  <h2>5. Documents and Copyrighted Content</h2>
+  <p>
+    The App is intended for reading and translating papers you have legitimate access to. Translated
+    output is for your own use. Please respect the copyright of the documents you process and the
+    terms of the publishers whose work you access.
+  </p>
+
+  <h2>6. Data Retention</h2>
+  <ul>
+    <li><strong>On-device data</strong> stays on your device until you delete it or remove the App.</li>
+    <li><strong>Content sent for AI processing</strong> is transmitted for the duration of the request
+      and is not stored by us. We do not operate a database of your documents, translations or notes.</li>
+  </ul>
+
+  <h2>7. Children's Privacy</h2>
+  <p>
+    PaperLingo is rated 4+ and is intended for researchers, students and professionals. We do not
+    knowingly collect personal information from children under 13. If you believe a child has provided
+    us personal information, contact us and we will delete it.
+  </p>
+
+  <h2>8. International Users</h2>
+  <p>
+    PaperLingo is available globally. Document text is processed by AI providers operating in China
+    (Alibaba Cloud, DeepSeek) and through a Cloudflare relay, so content may be processed outside
+    your own country.
+  </p>
+
+  <h2>9. Your Choices and Rights</h2>
+  <ul>
+    <li><strong>Delete your data</strong> — delete individual items in the App, or delete the App to remove everything stored locally.</li>
+    <li><strong>Request deletion</strong> — email <a href="mailto:frankali@126.com">frankali@126.com</a>. Because we do not maintain a server-side store of your documents, there is normally nothing for us to delete; we will confirm either way.</li>
+    <li><strong>Ask what we hold</strong> — the same address. We will explain exactly what information we have received about you and what we have not.</li>
+  </ul>
+
+  <h2>10. Changes to This Policy</h2>
+  <p>
+    We may update this policy as the App changes. The "Last updated" date above always reflects the
+    current version, and material changes will be noted in the App's release notes.
+  </p>
+
+  <h2>11. Contact</h2>
+  <p>
+    PaperLingo is developed by an independent developer.<br />
+    Email: <a href="mailto:frankali@126.com">frankali@126.com</a><br />
+    We aim to respond within 7 business days.
+  </p>
+
+  <footer>
+    PaperLingo · <a href="./index.html">Support</a> ·
+    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple Standard EULA)</a>
+  </footer>
+
+</div>
+</body>
+</html>

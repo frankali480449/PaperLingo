@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="PaperLingo support — help with reading, translating and exporting research papers. PaperLingo is an iOS/iPadOS app for reading foreign-language academic papers with the original layout preserved." />
+<meta name="theme-color" content="#0a84ff" />
+<title>PaperLingo · Support</title>
+<link rel="alternate" hreflang="en" href="./index.html" />
+<link rel="alternate" hreflang="zh-Hans" href="./index-zh.html" />
+<link rel="canonical" href="./index.html" />
+<script>
+  // Auto-redirect Chinese readers to the Simplified Chinese support page.
+  (function () {
+    try {
+      var p = location.pathname;
+      if (p.endsWith('/index.html') || p.endsWith('/index-zh.html')) {
+        var lang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+        var onZh = p.endsWith('index-zh.html');
+        if (!onZh && lang.indexOf('zh') === 0) {
+          location.replace(p.replace('index.html', 'index-zh.html'));
+        }
+      }
+    } catch (e) {}
+  })();
+</script>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1d1d1f;
+    --muted: #6e6e73;
+    --line: #d2d2d7;
+    --accent: #0a84ff;
+    --accent-bg: #f5f5f7;
+    --code-bg: #f5f5f7;
+    --max: 880px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000;
+      --fg: #f5f5f7;
+      --muted: #a1a1a6;
+      --line: #424245;
+      --accent: #0a84ff;
+      --accent-bg: #1c1c1e;
+      --code-bg: #1c1c1e;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text",
+      "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 56px 24px 96px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 40px; }
+  .brand {
+    font-size: 14px; color: var(--muted);
+    letter-spacing: 0.04em; text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  h1 { font-size: 36px; line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.02em; }
+  h2 { font-size: 22px; margin: 40px 0 10px; letter-spacing: -0.01em; }
+  h3 { font-size: 17px; margin: 22px 0 8px; font-weight: 600; }
+  p { margin: 0 0 12px; }
+  .muted { color: var(--muted); }
+  ul, ol { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  code {
+    background: var(--code-bg); padding: 2px 6px;
+    border-radius: 4px;
+    font-family: "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.92em;
+  }
+  .card {
+    background: var(--accent-bg);
+    padding: 18px 22px; border-radius: 12px; margin: 20px 0;
+  }
+  .lang-switch { float: right; font-size: 14px; color: var(--muted); }
+  .lang-switch a { margin-left: 8px; padding: 4px 10px; border-radius: 6px; }
+  .lang-switch a.active { background: var(--accent); color: #fff; }
+  .lang-switch a:hover { text-decoration: none; }
+  .lang-switch a.active:hover { opacity: 0.9; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 500; }
+  .pill {
+    display: inline-block; padding: 2px 9px; border-radius: 999px;
+    background: var(--accent-bg); color: var(--accent);
+    font-size: 12px; font-weight: 600; letter-spacing: 0.02em;
+  }
+  .btn {
+    display: inline-block; background: var(--accent); color: #fff;
+    padding: 12px 22px; border-radius: 10px; font-weight: 600;
+  }
+  .btn:hover { text-decoration: none; opacity: 0.9; }
+  footer {
+    margin-top: 80px; padding-top: 24px;
+    border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="lang-switch">
+    <a href="./index.html" class="active">English</a>
+    <a href="./index-zh.html">简体中文</a>
+  </div>
+
+  <header>
+    <div class="brand">PaperLingo · Support</div>
+    <h1>PaperLingo Support</h1>
+    <p class="muted">Read research papers in another language — without breaking a single layout.</p>
+  </header>
+
+  <p>
+    PaperLingo is an iPhone and iPad app for researchers, graduate students, and anyone who reads
+    academic papers written in a language that isn't their first. Paste an arXiv or DOI link (or import
+    a PDF), get a 3-minute Quick Read card, read the original for free, and — when a paper deserves a
+    deep read — get a bilingual version that keeps the original typography, columns, tables, figures
+    and formulas in place.
+  </p>
+
+  <div class="card">
+    <p style="margin:0"><strong>Need a hand?</strong> Email
+      <a href="mailto:frankali@126.com">frankali@126.com</a> and we'll help.
+      Please include your device model, iOS version and the app version
+      (Settings → your profile → the version line). A screenshot of the problem speeds things up a lot.</p>
+  </div>
+
+  <h2>Getting started</h2>
+
+  <h3>Find and read a paper</h3>
+  <ul>
+    <li><strong>Paste a link.</strong> Copy an arXiv abstract URL or a DOI and paste it into the app. It resolves the paper, pulls metadata, and offers to download the open-access PDF when one is legally available.</li>
+    <li><strong>Import a PDF.</strong> If you already have the file, import it from Files, your photo library, or by taking a photo of a page.</li>
+    <li><strong>Import from Zotero.</strong> Export a BibTeX file from Zotero and import it — the app batch-downloads the open-access PDFs it can legally obtain.</li>
+    <li><strong>Read the original free.</strong> The built-in reader opens the original PDF with no credits and no quota. Reading is always free.</li>
+  </ul>
+
+  <h3>The Quick Read card</h3>
+  <p>
+    Paste a link and you get a structured card: the research field, a one-sentence takeaway,
+    the key points section by section, and the terms worth knowing. It exists so you can decide in
+    three minutes whether a paper deserves your evening.
+  </p>
+
+  <h3>Deep read: layout-preserving translation</h3>
+  <p>
+    When a paper is worth reading properly, PaperLingo translates it into a bilingual document that
+    keeps the original layout — columns, tables, figures and formulas stay where they were, and the
+    translation is placed alongside. You can export to PDF, or to editable PowerPoint and Word.
+  </p>
+
+  <h2>Free vs. Pro</h2>
+
+  <table>
+    <thead>
+      <tr><th>What you can do</th><th>Free</th><th>PaperLingo Pro</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Read the original PDF in the built-in reader</td><td>Always free</td><td>Always free</td></tr>
+      <tr><td>Quick Read cards, term extraction, page explanations, abstract translation, writing assistant</td><td>3 uses each</td><td>Unlimited by daily caps</td></tr>
+      <tr><td>Full-document translation</td><td>3 trial attempts &times; 3 pages each (9 pages total)</td><td>400 pages / month, 4,000 pages / year, or 12,000 pages one&nbsp;time</td></tr>
+      <tr><td>Export watermark</td><td>Trial output is watermarked</td><td>Clean exports, no watermark</td></tr>
+      <tr><td>Your own glossary</td><td>Yes</td><td>Yes</td></tr>
+    </tbody>
+  </table>
+
+  <p class="muted">
+    Pro plans are billed through Apple's App Store. If a translation runs out of quota, you can
+    also top up with credits, or wait for the next reset.
+  </p>
+
+  <h2>Frequently asked questions</h2>
+
+  <h3>Why did a translation fail?</h3>
+  <p>
+    Most failures are one of three things: the PDF is a scan with no embedded text (so OCR has to
+    recover it, which takes longer and can be less accurate on bad scans), the document is longer
+    than the translation engine accepts in one pass, or the upstream service was temporarily
+    unavailable. If the whole document fails, try importing it again, or try the original PDF
+    from arXiv instead of a scan.
+  </p>
+
+  <h3>Why is my translated output watermarked?</h3>
+  <p>
+    Trial output carries a small "PaperLingo Trial" mark on each page. Subscribers get clean output.
+    Existing cards you've already generated stay viewable, copyable and shareable either way.
+  </p>
+
+  <h3>Can I get the open-access PDF automatically?</h3>
+  <p>
+    Sometimes, yes. PaperLingo checks OpenAlex, Semantic Scholar and Europe PMC for a legally
+    available open-access copy. If none is available, it will not work around the publisher's
+    access controls — you'll be taken to the publisher's page instead.
+  </p>
+
+  <h3>Is my document uploaded to a server?</h3>
+  <p>
+    The original PDF file itself is never uploaded, and OCR runs entirely on your device. But the
+    <em>text</em> extracted from your document has to reach the AI engine to be translated — that
+    request goes out over the network. The full details are in the
+    <a href="./privacy.html">Privacy Policy</a>, and we think you should read it before you rely on the app.
+  </p>
+
+  <h3>Can I use PaperLingo on my Mac?</h3>
+  <p>
+    Yes — PaperLingo runs on Apple silicon Macs and Intel Macs running macOS 13.5 or later via
+    Mac Catalyst, and your library and settings carry over. It is the same app and the same
+    subscription.
+  </p>
+
+  <h3>How do I cancel or get a refund?</h3>
+  <p>
+    Subscriptions are managed by Apple: Settings → your name → Subscriptions → PaperLingo.
+    Refunds must go through Apple's <em>"Report a Problem"</em> link in your purchase confirmation
+    email — we cannot issue refunds directly.
+  </p>
+
+  <h2>Open-source acknowledgements</h2>
+  <p class="muted">PaperLingo builds on the work of these projects. Thank you to their maintainers.</p>
+  <table>
+    <thead><tr><th>Component</th><th>Used for</th><th>License</th></tr></thead>
+    <tbody>
+      <tr><td>OpenCV</td><td>Image processing and text erasing</td><td>Apache-2.0</td></tr>
+      <tr><td>ZIPFoundation</td><td>Office document archive handling</td><td>MIT</td></tr>
+      <tr><td>SheetJS (xlsx.js)</td><td>Spreadsheet rendering</td><td>Apache-2.0</td></tr>
+      <tr><td>Mammoth.js</td><td>DOCX rendering</td><td>BSD-2-Clause</td></tr>
+      <tr><td>JSZip</td><td>OOXML archive handling</td><td>MIT / GPLv3</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Contact</h2>
+  <p>
+    Email: <a href="mailto:frankali@126.com">frankali@126.com</a><br />
+    Typical response time: 2–3 business days.
+  </p>
+
+  <footer>
+    PaperLingo is developed by an independent developer. ·
+    <a href="./privacy.html">Privacy Policy</a> ·
+    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple Standard EULA)</a>
+  </footer>
+
+</div>
+</body>
+</html>
